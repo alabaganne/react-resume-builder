@@ -22,4 +22,10 @@ Open http://localhost:3000. Run `npm run build` to build the app and `npm start`
 
 ## Current status
 
-The previous public demo URL is unavailable. Use the local application until a public deployment is restored. Check exported formatting and imported content before sending a resume; this project does not guarantee acceptance by applicant tracking systems.
+Check exported formatting and imported content before sending a resume; this project does not guarantee acceptance by applicant tracking systems.
+
+## Demo
+
+[Open the demo](https://ats-react-resume-builder.vercel.app).
+
+![resume-builder screenshot](https://raw.githubusercontent.com/alabaganne/Portfolio/main/public/projects/ats-resume-builder-demo.png)
