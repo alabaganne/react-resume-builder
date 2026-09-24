@@ -244,10 +244,11 @@ export const ExperienceSection: React.FC = () => {
                                   <div className="flex items-center space-x-2 mt-2">
                                     <Checkbox
                                       id={`current-${exp.id}`}
-                                      checked={exp.current}
+                                      checked={!!exp.current}
                                       onCheckedChange={(checked) => {
-                                        updateExperience(exp.id, 'current', checked);
-                                        if (checked) {
+                                        const isChecked = Boolean(checked);
+                                        updateExperience(exp.id, 'current', isChecked);
+                                        if (isChecked) {
                                           updateExperience(exp.id, 'endDate', '');
                                         }
                                       }}
